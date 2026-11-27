@@ -1767,10 +1767,75 @@
    "src": "1.jpg",
    "sm": "1-sm.jpg",
    "w": 1800,
+   "h": 559,
+   "sw": 760,
+   "sh": 236,
+   "cap": "The clean baseline winglet and the three single-edge designs at the base serration size, drawn from my geometry equations. The leading edge is tested first, then the top and trailing edges."
+  },
+  {
+   "src": "2.jpg",
+   "sm": "2-sm.jpg",
+   "w": 1800,
    "h": 945,
    "sw": 760,
    "sh": 399,
-   "cap": "Wingtip outline from my Python script: filleted top corner (r = 50) and slanted sine-wave trailing-edge serrations aligned with the airflow."
+   "cap": "An early output of my Python geometry tool (October 2026): slanted sine-wave serrations on the trailing edge, lined up with the airflow."
+  },
+  {
+   "src": "3.jpg",
+   "sm": "3-sm.jpg",
+   "w": 1800,
+   "h": 1383,
+   "sw": 760,
+   "sh": 584,
+   "cap": "Baseline winglet planform, modelled on the A320neo Sharklet: I traced the height, top-edge length and trailing-edge angle from a side view and derived the rest."
+  },
+  {
+   "src": "4.jpg",
+   "sm": "4-sm.jpg",
+   "w": 1800,
+   "h": 603,
+   "sw": 760,
+   "sh": 255,
+   "cap": "How each serration is defined: a sine wave of amplitude A and wavelength \u03bb centred on the edge, ending on a half wave so the corners stay fixed. On the swept edges the waves run with the airflow."
+  },
+  {
+   "src": "5.jpg",
+   "sm": "5-sm.jpg",
+   "w": 1800,
+   "h": 726,
+   "sw": 760,
+   "sh": 307,
+   "cap": "Planned test set-up in the 0.76 m open-jet tunnel: a printed NACA 0012 wing on a two-axis load cell, with interchangeable winglets (provisional design)."
+  },
+  {
+   "src": "6.jpg",
+   "sm": "6-sm.jpg",
+   "w": 1800,
+   "h": 1060,
+   "sw": 760,
+   "sh": 447,
+   "cap": "Method workflow with its decision gates and fallbacks, from preparation to analysis. A day-1 check trades winglets for longer records if the uncertainty is larger than expected."
+  }
+ ],
+ "cfd-uas": [
+  {
+   "src": "1.jpg",
+   "sm": "1-sm.jpg",
+   "w": 1360,
+   "h": 714,
+   "sw": 760,
+   "sh": 399,
+   "cap": "Mesh repair: refining only the thin trailing edges removed most of the distorted cells and changed lift by 10% and drag by 20%. Half-model forces at 40 m/s and 0\u00b0, preliminary until submission."
+  },
+  {
+   "src": "2.jpg",
+   "sm": "2-sm.jpg",
+   "w": 1800,
+   "h": 687,
+   "sw": 760,
+   "sh": 290,
+   "cap": "Mesh-independence study on four systematically refined meshes: lift settles, drag keeps falling, so its discretisation uncertainty is reported. Preliminary until submission."
   }
  ]
 }
